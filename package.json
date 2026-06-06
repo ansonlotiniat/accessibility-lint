@@ -1,0 +1,26 @@
+{
+  "name": "accessibility-lint",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Static accessibility checks for public-service HTML.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "static-analysis"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
